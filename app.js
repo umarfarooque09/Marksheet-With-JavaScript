@@ -76,7 +76,7 @@ else {
         </div>
 
         <!-- Marks Section -->
-        <h5 class="mt-4">Marks Obtained</h5>
+        <h5 class="mt-4">Result</h5>
         <table class="table table-bordered text-center">
             <thead style="  background: #0044cc; color: white;">
                 <tr>
